@@ -4,35 +4,35 @@ export default function Skills() {
   const skillCategories = [
     {
       category: "Languages",
-      skills: ["Java", "JavaScript", "TypeScript", "SQL"]
+      skills: ["Java", "JavaScript (ES6+)", "TypeScript", "SQL", "HTML5", "CSS3"]
     },
     {
       category: "Frontend Development",
-      skills: ["React.js", "Tailwind CSS", "Shadcn UI", "HTML5", "CSS3"]
+      skills: ["React.js (v19)", "Zustand", "Tailwind CSS", "DaisyUI", "Canvas API", "Shadcn UI"]
     },
     {
-      category: "Backend & Real-Time",
-      skills: ["Node.js", "Express.js", "REST APIs", "WebSocket", "Socket.IO"]
+      category: "Backend & Real-Time Architecture",
+      skills: ["Node.js", "Express.js", "Socket.IO", "WebSockets", "JWT & HttpOnly Auth", "REST APIs"]
     },
     {
-      category: "Databases",
-      skills: ["MongoDB", "MySQL", "PostgreSQL"]
+      category: "Databases & Vector Storage",
+      skills: ["MongoDB Atlas", "Qdrant (Vector DB)", "MySQL", "JDBC Driver", "PostgreSQL"]
     },
     {
-      category: "AI / Machine Learning",
-      skills: ["GPT API Integration", "RAG Pipelines", "Prompt Engineering", "Predictive Analytics"]
+      category: "AI Engineering & Intelligent Systems",
+      skills: ["Gemini AI API", "RAG Pipelines", "Vector Embeddings", "Document Intelligence", "Prompt Engineering"]
     },
     {
-      category: "DevOps & Cloud",
-      skills: ["Docker", "Cloudflare Workers", "Vercel", "Render", "CI/CD (GitHub Actions)"]
+      category: "Cloud, Infrastructure & Media",
+      skills: ["Cloudinary CDN", "NodeMailer (Email OTP)", "Vercel", "Render", "Docker", "Git & GitHub"]
     },
     {
-      category: "Tools & Design",
-      skills: ["Git", "GitHub", "Postman (API Testing)", "Figma", "Adobe XD"]
+      category: "Developer Tools & UI Tech",
+      skills: ["Vite", "Java Swing (GUI)", "Postman (API Testing)", "Figma", "Web Speech API"]
     },
     {
-      category: "Core Coursework",
-      skills: ["Data Structures & Algorithms", "DBMS", "Operating Systems", "Computer Networks"]
+      category: "Core Computer Science",
+      skills: ["Data Structures & Algorithms", "DBMS", "Operating Systems", "Computer Networks", "OOP"]
     }
   ];
 
@@ -44,7 +44,7 @@ export default function Skills() {
             Technical Skills & Arsenal
           </h2>
           <p className="text-secondary text-sm md:text-base mt-1 font-sans">
-            Technologies, frameworks, databases, and AI engineering tools I build with.
+            Technologies, frameworks, databases, and AI systems extracted directly from my GitHub repositories.
           </p>
         </div>
 

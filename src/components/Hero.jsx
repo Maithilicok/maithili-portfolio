@@ -41,7 +41,7 @@ export default function Hero({ onOpenContact }) {
             </span>
           </div>
           <p className="mt-2 text-2xl sm:text-5xl md:text-7xl lg:text-8xl xl:text-[105px] text-transparent bg-clip-text bg-gradient-to-r from-white via-zinc-200 to-zinc-400">
-            Engineering real-time platforms & web systems.
+            Building real-time platforms & web systems.
           </p>
         </div>
 

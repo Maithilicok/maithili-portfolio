@@ -92,7 +92,7 @@ export default function AllProjectsView({ onBack }) {
               <span>Back to Portfolio</span>
             </button>
             <h1 className="font-space-grotesk text-3xl sm:text-5xl font-extrabold tracking-tight text-white flex items-center gap-3">
-              <span>All Engineering Projects</span>
+              <span>Featured Software & Systems Catalog</span>
               <Sparkles className="h-7 w-7 text-blue-400" />
             </h1>
             <p className="text-secondary text-sm md:text-base mt-2 font-sans">

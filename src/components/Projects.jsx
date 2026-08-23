@@ -35,7 +35,7 @@ export default function Projects({ onNavigateAllProjects }) {
       description: "A zero-lag real-time messaging engine with Socket.io sync, JWT HttpOnly auth, OTP verification, rich emoji reactions & Gen Z retro aesthetic.",
       image: "/images/hifi_user.jpg",
       tags: ["React 19", "Socket.IO", "Node.js", "MongoDB", "Zustand", "Cloudinary"],
-      liveUrl: "https://hi-fi-real-time-chat-system.onrender.com",
+      liveUrl: "https://hi-fi-real-time-chat-system.vercel.app/",
       githubUrl: "https://github.com/Maithilicok/HiFi-Real-Time-Chat-System",
       bgGradient: "bg-gradient-to-br from-purple-950 via-amber-950 to-black",
       glowHover: "hover:shadow-[0_0_60px_-5px_rgba(250,204,21,0.55)] hover:border-amber-400/70"

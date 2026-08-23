@@ -58,7 +58,7 @@ export default function AllProjectsView({ onBack }) {
       description: "Production-grade real-time messaging engine with Socket.io sync, JWT HttpOnly auth, OTP workflow, rich emoji reactions & Gen Z retro aesthetic.",
       image: "/images/hifi_user.jpg",
       tags: ["React 19", "Socket.IO", "Node.js", "MongoDB", "Zustand", "Cloudinary"],
-      liveUrl: "https://hi-fi-real-time-chat-system.onrender.com",
+      liveUrl: "https://hi-fi-real-time-chat-system.vercel.app/",
       githubUrl: "https://github.com/Maithilicok/HiFi-Real-Time-Chat-System",
       bgGradient: "bg-gradient-to-br from-purple-950 via-amber-950 to-black",
       glowHover: "hover:shadow-[0_0_60px_-5px_rgba(250,204,21,0.5)] hover:border-amber-400/70"
@@ -68,7 +68,7 @@ export default function AllProjectsView({ onBack }) {
       name: "Student Management System",
       title: "Student Administration & DBMS Suite",
       description: "Enterprise student record management suite featuring SQL database architecture, attendance analytics, and academic report generation.",
-      image: "/images/spiel_user.png",
+      image: "/images/studman_user.png",
       tags: ["Java", "SQL", "DBMS", "PostgreSQL", "Swing"],
       liveUrl: "https://github.com/Maithilicok/Stud-Management-Sys",
       githubUrl: "https://github.com/Maithilicok/Stud-Management-Sys",

@@ -16,6 +16,18 @@ export default function AllProjectsView({ onBack }) {
       glowHover: "hover:shadow-[0_0_60px_-5px_rgba(168,85,247,0.5)] hover:border-purple-500/70"
     },
     {
+      id: "hifi",
+      name: "HiFi Chat",
+      title: "HiFi Chat — Production-Grade Real-Time Messaging Engine",
+      description: "Production-grade real-time messaging engine with Socket.io sync, JWT HttpOnly auth, OTP workflow, rich emoji reactions & Gen Z retro aesthetic.",
+      image: "/images/hifi_user.jpg",
+      tags: ["React 19", "Socket.IO", "Node.js", "MongoDB", "Zustand", "Cloudinary"],
+      liveUrl: "https://hi-fi-real-time-chat-system.vercel.app/",
+      githubUrl: "https://github.com/Maithilicok/HiFi-Real-Time-Chat-System",
+      bgGradient: "bg-gradient-to-br from-purple-950 via-amber-950 to-black",
+      glowHover: "hover:shadow-[0_0_60px_-5px_rgba(250,204,21,0.5)] hover:border-amber-400/70"
+    },
+    {
       id: "contexta",
       name: "Contexta",
       title: "Contexta — Document Intelligence RAG",
@@ -28,6 +40,18 @@ export default function AllProjectsView({ onBack }) {
       glowHover: "hover:shadow-[0_0_60px_-5px_rgba(16,185,129,0.5)] hover:border-emerald-500/70"
     },
     {
+      id: "spiel",
+      name: "Spiel",
+      title: "Spiel — Voice & Topic Generator",
+      description: "A lightweight web app for dynamic topic generation & category filtering with randomized selection algorithms and voice prompts.",
+      image: "/images/brevio_user.png",
+      tags: ["+ All", "GD Round", "Current Affairs", "Tech", "Career", "India Focus"],
+      liveUrl: "https://spiel-voice.vercel.app/",
+      githubUrl: "https://github.com/Maithilicok/Spiel-Voice",
+      bgGradient: "bg-gradient-to-br from-lime-950 via-[#09090B] to-black",
+      glowHover: "hover:shadow-[0_0_60px_-5px_rgba(132,204,22,0.5)] hover:border-lime-500/70"
+    },
+    {
       id: "brevio",
       name: "Brevio",
       title: "Brevio — Cyber URL Shortener & Analytics",
@@ -38,30 +62,6 @@ export default function AllProjectsView({ onBack }) {
       githubUrl: "https://github.com/Maithilicok/Brevio",
       bgGradient: "bg-gradient-to-br from-teal-950 via-cyan-950 to-black",
       glowHover: "hover:shadow-[0_0_60px_-5px_rgba(6,182,212,0.5)] hover:border-cyan-500/70"
-    },
-    {
-      id: "spiel",
-      name: "Spiel",
-      title: "Spiel — Voice & Topic Generator",
-      description: "A lightweight web app for dynamic topic generation & category filtering with randomized selection algorithms and voice prompts.",
-      image: "/images/brevio_user.png",
-      tags: ["+ All", "GD Round", "Current Affairs", "Tech", "Career", "India Focus"],
-      liveUrl: "https://spiel-topics.vercel.app",
-      githubUrl: "https://github.com/Maithilicok/Spiel-Voice",
-      bgGradient: "bg-gradient-to-br from-lime-950 via-[#09090B] to-black",
-      glowHover: "hover:shadow-[0_0_60px_-5px_rgba(132,204,22,0.5)] hover:border-lime-500/70"
-    },
-    {
-      id: "hifi",
-      name: "HiFi Chat",
-      title: "HiFi Chat — Production-Grade Real-Time Messaging Engine",
-      description: "Production-grade real-time messaging engine with Socket.io sync, JWT HttpOnly auth, OTP workflow, rich emoji reactions & Gen Z retro aesthetic.",
-      image: "/images/hifi_user.jpg",
-      tags: ["React 19", "Socket.IO", "Node.js", "MongoDB", "Zustand", "Cloudinary"],
-      liveUrl: "https://hi-fi-real-time-chat-system.vercel.app/",
-      githubUrl: "https://github.com/Maithilicok/HiFi-Real-Time-Chat-System",
-      bgGradient: "bg-gradient-to-br from-purple-950 via-amber-950 to-black",
-      glowHover: "hover:shadow-[0_0_60px_-5px_rgba(250,204,21,0.5)] hover:border-amber-400/70"
     },
     {
       id: "studman",

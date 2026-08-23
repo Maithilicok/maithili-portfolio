@@ -29,16 +29,16 @@ export default function Projects({ onNavigateAllProjects }) {
       glowHover: "hover:shadow-[0_0_60px_-5px_rgba(16,185,129,0.55)] hover:border-emerald-500/70"
     },
     {
-      id: "spiel",
-      name: "Spiel",
-      title: "Spiel — Voice & Topic Generator",
-      description: "A lightweight web app for dynamic topic generation & category filtering with randomized selection algorithms and voice prompts.",
-      image: "/images/brevio_user.png",
-      tags: ["+ All", "GD Round", "Current Affairs", "Tech", "Career", "India Focus"],
-      liveUrl: "https://spiel-voice.vercel.app/",
-      githubUrl: "https://github.com/Maithilicok/Spiel-Voice",
-      bgGradient: "bg-gradient-to-br from-lime-950 via-[#09090B] to-black",
-      glowHover: "hover:shadow-[0_0_60px_-5px_rgba(132,204,22,0.55)] hover:border-lime-500/70"
+      id: "hifi",
+      name: "HiFi Chat",
+      title: "HiFi Chat — Production-Grade Real-Time Messaging Engine",
+      description: "A zero-lag real-time messaging engine with Socket.io sync, JWT HttpOnly auth, OTP verification, rich emoji reactions & Gen Z retro aesthetic.",
+      image: "/images/hifi_user.jpg",
+      tags: ["React 19", "Socket.IO", "Node.js", "MongoDB", "Zustand", "Cloudinary"],
+      liveUrl: "https://hi-fi-real-time-chat-system.onrender.com",
+      githubUrl: "https://github.com/Maithilicok/HiFi-Real-Time-Chat-System",
+      bgGradient: "bg-gradient-to-br from-purple-950 via-amber-950 to-black",
+      glowHover: "hover:shadow-[0_0_60px_-5px_rgba(250,204,21,0.55)] hover:border-amber-400/70"
     }
   ];
 

@@ -53,27 +53,15 @@ export default function AllProjectsView({ onBack }) {
     },
     {
       id: "hifi",
-      name: "HiFi",
-      title: "HiFi — Real-Time WebSocket Chat Platform",
-      description: "Production-grade real-time messaging architecture engineered for sub-100ms message delivery, room presence, & state management.",
-      image: "/images/ideaslate_user.png",
-      tags: ["React.js", "Node.js", "Socket.IO", "Zustand", "MongoDB", "Express"],
-      liveUrl: "https://hifi-chat.onrender.com",
+      name: "HiFi Chat",
+      title: "HiFi Chat — Production-Grade Real-Time Messaging Engine",
+      description: "Production-grade real-time messaging engine with Socket.io sync, JWT HttpOnly auth, OTP workflow, rich emoji reactions & Gen Z retro aesthetic.",
+      image: "/images/hifi_user.jpg",
+      tags: ["React 19", "Socket.IO", "Node.js", "MongoDB", "Zustand", "Cloudinary"],
+      liveUrl: "https://hi-fi-real-time-chat-system.onrender.com",
       githubUrl: "https://github.com/Maithilicok/HiFi-Real-Time-Chat-System",
-      bgGradient: "bg-gradient-to-br from-blue-950 via-slate-950 to-black",
-      glowHover: "hover:shadow-[0_0_60px_-5px_rgba(59,130,246,0.5)] hover:border-blue-500/70"
-    },
-    {
-      id: "aptiease",
-      name: "AptiEase",
-      title: "AptiEase — Placement Prep & Test Engine",
-      description: "Comprehensive placement preparation platform featuring timed practice modules, category-wise aptitude tests, and real-time score tracking.",
-      image: "/images/brevio_user.png",
-      tags: ["React.js", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
-      liveUrl: "https://aptiease.vercel.app",
-      githubUrl: "https://github.com/Maithilicok/AptiEase",
-      bgGradient: "bg-gradient-to-br from-amber-950 via-zinc-950 to-black",
-      glowHover: "hover:shadow-[0_0_60px_-5px_rgba(245,158,11,0.5)] hover:border-amber-500/70"
+      bgGradient: "bg-gradient-to-br from-purple-950 via-amber-950 to-black",
+      glowHover: "hover:shadow-[0_0_60px_-5px_rgba(250,204,21,0.5)] hover:border-amber-400/70"
     },
     {
       id: "studman",

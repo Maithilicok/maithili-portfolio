@@ -66,10 +66,10 @@ export default function AllProjectsView({ onBack }) {
     {
       id: "studman",
       name: "Student Management System",
-      title: "Student Administration & DBMS Suite",
-      description: "Enterprise student record management suite featuring SQL database architecture, attendance analytics, and academic report generation.",
+      title: "Student Management System — Java Swing & MySQL Desktop App",
+      description: "A 2nd-year college desktop project built with Java Swing GUI & MySQL JDBC database for basic CRUD operations (Add, View, Update, and Remove student records).",
       image: "/images/studman_user.png",
-      tags: ["Java", "SQL", "DBMS", "PostgreSQL", "Swing"],
+      tags: ["Java", "Swing (GUI)", "MySQL", "JDBC", "CRUD Operations"],
       liveUrl: "https://github.com/Maithilicok/Stud-Management-Sys",
       githubUrl: "https://github.com/Maithilicok/Stud-Management-Sys",
       bgGradient: "bg-gradient-to-br from-emerald-950 via-zinc-950 to-black",

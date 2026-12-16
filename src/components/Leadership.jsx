@@ -1,7 +1,9 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Award, Users, ShieldCheck, Sparkles, Trophy, Star } from 'lucide-react';
+import { AnimatePresence, motion } from 'framer-motion';
 
 export default function Leadership() {
+  const [hoveredHonorIdx, setHoveredHonorIdx] = useState(null);
   const positions = [
     {
       title: "Vice President",
@@ -52,12 +54,16 @@ export default function Leadership() {
     {
       title: "Event Manager Award",
       org: "National Institute of Event Management (NIEM), Pune",
-      desc: "Awarded Event Manager recognition by NIEM Pune for outstanding event organization, leadership, and operational execution."
+      desc: "Awarded Event Manager recognition by NIEM Pune for outstanding event organization, leadership, and operational execution.",
+      image: "/images/awards/niem-award.jpg",
+      imagePosition: "object-[center_26%]"
     },
     {
       title: "IQAC Student Coordinator Award",
       org: "DYPCOE Quality Assurance Council",
-      desc: "Honored for excellence in student governance & accreditation reporting."
+      desc: "Honored for excellence in student governance & accreditation reporting.",
+      image: "/images/awards/iqac-award.jpg",
+      imagePosition: "object-[center_22%]"
     }
   ];
 
@@ -124,23 +130,99 @@ export default function Leadership() {
           </h3>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {honors.map((item, hIdx) => (
-              <div
-                key={hIdx}
-                className="p-4 rounded-xl bg-[#121215] border border-[#1C1C1F] hover:border-purple-500/30 transition-all hover:-translate-y-1 duration-300"
-              >
-                <Star className="h-4 w-4 text-purple-400 mb-2" />
-                <h4 className="font-space-grotesk font-bold text-sm text-white mb-1">
-                  {item.title}
-                </h4>
-                <p className="text-[11px] font-geist-mono text-purple-300 mb-2">
-                  {item.org}
-                </p>
-                <p className="text-xs text-secondary leading-relaxed">
-                  {item.desc}
-                </p>
-              </div>
-            ))}
+            {honors.map((item, hIdx) => {
+              const hasImage = Boolean(item.image);
+              const isHovered = hasImage && hoveredHonorIdx === hIdx;
+              const alignClass =
+                hIdx === honors.length - 1
+                  ? 'left-1/2 -translate-x-1/2 sm:left-auto sm:right-0 sm:translate-x-0'
+                  : 'left-1/2 -translate-x-1/2 sm:left-0 sm:translate-x-0 lg:left-1/2 lg:-translate-x-1/2';
+
+              return (
+                <div
+                  key={hIdx}
+                  onMouseEnter={hasImage ? () => setHoveredHonorIdx(hIdx) : undefined}
+                  onMouseLeave={hasImage ? () => setHoveredHonorIdx(null) : undefined}
+                  onFocus={hasImage ? () => setHoveredHonorIdx(hIdx) : undefined}
+                  onBlur={hasImage ? () => setHoveredHonorIdx(null) : undefined}
+                  tabIndex={hasImage ? 0 : undefined}
+                  className={`group relative rounded-xl transition-all duration-300 ${
+                    isHovered ? 'z-30' : 'z-10'
+                  } ${hasImage ? 'focus:outline-none' : 'hover:-translate-y-1'}`}
+                >
+                  {/* Base Card */}
+                  <div className="relative h-full overflow-hidden p-4 rounded-xl bg-[#121215] border border-[#1C1C1F] group-hover:border-purple-500/35 transition-all duration-300">
+                    {hasImage && (
+                      <>
+                        <img
+                          src={item.image}
+                          alt={item.title}
+                          loading="lazy"
+                          className={`pointer-events-none select-none absolute inset-0 w-full h-full object-cover ${item.imagePosition || 'object-center'} grayscale contrast-[1.15] opacity-[0.15] transition-all duration-500 ease-out`}
+                        />
+                        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#09090B]/95 via-[#121215]/75 to-[#121215]/55" />
+                      </>
+                    )}
+
+                    <div className="relative z-10">
+                      <Star className="h-4 w-4 text-purple-400 mb-2" />
+                      <h4 className="font-space-grotesk font-bold text-sm text-white mb-1">
+                        {item.title}
+                      </h4>
+                      <p className="text-[11px] font-geist-mono text-purple-300 mb-2">
+                        {item.org}
+                      </p>
+                      <p className="text-xs text-secondary leading-relaxed">
+                        {item.desc}
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Expanded Neat In-Place Card on Hover */}
+                  <AnimatePresence>
+                    {isHovered && (
+                      <div
+                        className={`absolute top-1/2 -translate-y-1/2 ${alignClass} w-[min(360px,calc(100vw-2rem))] z-30`}
+                      >
+                        <motion.div
+                          initial={{ opacity: 0, scale: 0.94 }}
+                          animate={{ opacity: 1, scale: 1 }}
+                          exit={{ opacity: 0, scale: 0.96 }}
+                          transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
+                          className="rounded-2xl bg-[#121215] border border-[#27272A] ring-1 ring-purple-500/25 shadow-[0_24px_60px_-15px_rgba(0,0,0,0.92),0_0_28px_-12px_rgba(168,85,247,0.28)] overflow-hidden"
+                        >
+                          <div className="p-2.5 pb-0">
+                            <div className="relative aspect-[3/2] w-full rounded-xl overflow-hidden border border-white/10 bg-[#09090B]">
+                              <img
+                                src={item.image}
+                                alt={item.title}
+                                className={`w-full h-full object-cover ${item.imagePosition || 'object-center'}`}
+                              />
+                              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#09090B]/30 via-transparent to-transparent" />
+                            </div>
+                          </div>
+
+                          <div className="p-4 pt-3">
+                            <div className="flex items-center gap-2 mb-1">
+                              <Star className="h-3.5 w-3.5 text-purple-400 shrink-0" />
+                              <h4 className="font-space-grotesk font-bold text-sm text-white leading-snug">
+                                {item.title}
+                              </h4>
+                            </div>
+                            <p className="text-[11px] font-geist-mono text-purple-300 leading-relaxed mb-2">
+                              {item.org}
+                            </p>
+                            <p className="text-xs text-secondary leading-relaxed">
+                              {item.desc}
+                            </p>
+                          </div>
+                        </motion.div>
+                      </div>
+                    )}
+                  </AnimatePresence>
+                </div>
+              );
+            })}
           </div>
         </div>
       </div>

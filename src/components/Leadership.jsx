@@ -52,16 +52,12 @@ export default function Leadership() {
     {
       title: "Event Manager Award",
       org: "National Institute of Event Management (NIEM), Pune",
-      desc: "Awarded Event Manager recognition by NIEM Pune for outstanding event organization, leadership, and operational execution.",
-      image: "/awards/niem.jpg",
-      imageClass: "opacity-[0.15] group-hover:opacity-30"
+      desc: "Awarded Event Manager recognition by NIEM Pune for outstanding event organization, leadership, and operational execution."
     },
     {
       title: "IQAC Student Coordinator Award",
       org: "DYPCOE Quality Assurance Council",
-      desc: "Honored for excellence in student governance & accreditation reporting.",
-      image: "/awards/iqac.jpg",
-      imageClass: "opacity-[0.22] group-hover:opacity-40"
+      desc: "Honored for excellence in student governance & accreditation reporting."
     }
   ];
 
@@ -131,32 +127,18 @@ export default function Leadership() {
             {honors.map((item, hIdx) => (
               <div
                 key={hIdx}
-                className="group relative overflow-hidden p-4 min-h-[190px] rounded-xl bg-[#121215] border border-[#1C1C1F] hover:border-purple-500/30 transition-all hover:-translate-y-1 duration-300"
+                className="p-4 rounded-xl bg-[#121215] border border-[#1C1C1F] hover:border-purple-500/30 transition-all hover:-translate-y-1 duration-300"
               >
-                {item.image && (
-                  <>
-                    <img
-                      src={item.image}
-                      alt=""
-                      loading="lazy"
-                      className={`absolute inset-0 h-full w-full object-cover object-[center_60%] grayscale transition-opacity duration-300 ${item.imageClass}`}
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-r from-[#121215]/80 to-transparent" />
-                  </>
-                )}
-
-                <div className="relative">
-                  <Star className="h-4 w-4 text-purple-400 mb-2" />
-                  <h4 className="font-space-grotesk font-bold text-sm text-white mb-1">
-                    {item.title}
-                  </h4>
-                  <p className="text-[11px] font-geist-mono text-purple-300 mb-2">
-                    {item.org}
-                  </p>
-                  <p className="text-xs text-secondary leading-relaxed">
-                    {item.desc}
-                  </p>
-                </div>
+                <Star className="h-4 w-4 text-purple-400 mb-2" />
+                <h4 className="font-space-grotesk font-bold text-sm text-white mb-1">
+                  {item.title}
+                </h4>
+                <p className="text-[11px] font-geist-mono text-purple-300 mb-2">
+                  {item.org}
+                </p>
+                <p className="text-xs text-secondary leading-relaxed">
+                  {item.desc}
+                </p>
               </div>
             ))}
           </div>
